@@ -1,0 +1,129 @@
+
+
+
+*{
+
+    margin: 0;
+    padding: 0;
+    
+}
+
+
+.one{
+    background-color: #4e4e4c;
+    display: flex;
+    padding:20px;
+    position: sticky;
+    top: 0;
+    box-shadow: 4px 10px rgba(0,0,0,0.2);
+    z-index:1000;
+}
+.items{
+    list-style:none;
+    margin-left: auto;
+    display: flex;
+    gap:20px;
+
+}
+.items li a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+
+}
+.items li a:hover{
+
+background-color: red;
+    
+        border-radius: 5px;
+    
+}
+
+
+
+
+
+
+    .picture{
+background-image: url(restrant.jpj);
+height:300px;
+text-align: center;
+padding: 20px;
+color: white;
+    }
+
+.images{
+ display: flex;
+        padding: 20px;
+        
+        gap:100px;
+}
+.cake{
+    border-radius:20px;
+    border-width: 1px;
+    
+   border-style:  none;
+   border-color: black;
+   box-shadow:0 5px 15px rgb(140, 140, 140);
+
+}
+ .briyani{
+    border-radius:20px;
+    border-width: 1px;
+     box-shadow:0 5px 15px rgb(140, 140, 140);
+    border-style:none;
+
+ }
+ 
+
+
+    .fish{
+ border-radius:20px;
+    border-width: 1px;
+   border-style:none;
+    box-shadow:0 5px 15px rgb(140, 140, 140);
+    }
+   .navigation{
+    list-style:none ;
+    text-decoration: none;
+    color:white;
+   }
+
+
+   .navigation li a{
+
+       
+        color: white;
+        text-decoration: none;
+    
+        
+
+}
+   
+   .first{
+    color: white;
+   }
+   .total{
+    background-color: #4e4e4c;
+    color: white;
+    display: flex;
+    gap:100px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 40px;
+    padding:40px;
+    gap:40px;
+   }
+   
+   .total{
+    display: flex;
+
+   }
+   .list{
+    text-align:center;
+     padding:20px;
+     text-decoration:underline;
+     margin:40px;
+     gap:20px;
+   }
+  
